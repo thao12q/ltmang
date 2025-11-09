@@ -1,0 +1,7 @@
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\bin\Debug\UDP_ChatDemo.exe.config
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\bin\Debug\UDP_ChatDemo.exe
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\bin\Debug\UDP_ChatDemo.pdb
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\obj\Debug\UDP_ChatDemo.csproj.AssemblyReference.cache
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\obj\Debug\UDP_ChatDemo.csproj.CoreCompileInputs.cache
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\obj\Debug\UDP_ChatDemo.exe
+D:\C#\UDP_ChatDemo\UDP_ChatDemo\obj\Debug\UDP_ChatDemo.pdb

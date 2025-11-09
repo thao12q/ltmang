@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "UDP_Server\\UDP_Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UDP_Client\\UDP_Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
